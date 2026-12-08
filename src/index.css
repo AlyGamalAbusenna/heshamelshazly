@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", sans-serif;
+  --font-body: "Tajawal", sans-serif;
+  --font-sig-ar: "Aref Ruqaa", serif;
+  --font-sig-en: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: #090a10;
+    color: #f8f6f0;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-signature-ar {
+  font-family: var(--font-sig-ar);
+}
+
+.font-signature-en {
+  font-family: var(--font-sig-en);
+}
+
+/* Smooth infinite conveyor belts — compositor-only transform */
+@keyframes belt-scroll-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes belt-scroll-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(50%, 0, 0);
+  }
+}
+
+.belt-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.belt-logos-ltr {
+  animation: belt-scroll-ltr 30s linear infinite;
+}
+
+.belt-logos-rtl {
+  animation: belt-scroll-rtl 30s linear infinite;
+}
+
+.belt-posters-slow-ltr {
+  animation: belt-scroll-ltr 46s linear infinite;
+}
+
+.belt-posters-slow-rtl {
+  animation: belt-scroll-rtl 46s linear infinite;
+}
+
+.belt-posters-med-ltr {
+  animation: belt-scroll-ltr 40s linear infinite;
+}
+
+.belt-posters-med-rtl {
+  animation: belt-scroll-rtl 40s linear infinite;
+}
+
+.belt-pause-on-hover:hover .belt-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .belt-track {
+    animation: none !important;
+  }
+}
