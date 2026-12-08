@@ -785,7 +785,7 @@ export const UI_COPY = {
       empty: "No matching works.",
       roleLabel: "Role",
       yearLabel: "Year",
-      typeLabel: "Format",
+      typeLabel: "Genre",
       close: "Close",
     },
     media: {

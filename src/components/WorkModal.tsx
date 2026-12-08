@@ -88,10 +88,10 @@ export function WorkModal({ work, lang, onClose }: WorkModalProps) {
                   <dt className="text-[#9FA5BD]">{t.yearLabel}</dt>
                   <dd className="font-mono font-bold tabular-nums text-white">{work.year}</dd>
                 </div>
-                <div className="flex items-center justify-between gap-4">
-                  <dt className="text-[#9FA5BD]">{t.typeLabel}</dt>
-                  <dd className="font-medium text-white">
-                    {lang === "ar" ? work.metaAr : work.metaEn}
+                <div className="flex items-start justify-between gap-4">
+                  <dt className="shrink-0 text-[#9FA5BD]">{t.typeLabel}</dt>
+                  <dd className="text-end font-medium text-white">
+                    {lang === "ar" ? work.genreAr || "-" : work.genreEn || "-"}
                   </dd>
                 </div>
                 {(work.roleAr || work.roleEn) && (

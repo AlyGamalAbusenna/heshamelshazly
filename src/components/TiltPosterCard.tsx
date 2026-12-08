@@ -66,9 +66,13 @@ export function TiltPosterCard({
             ? lang === "ar"
               ? "فيلم"
               : "Film"
-            : lang === "ar"
-              ? "مسلسل"
-              : "Series";
+            : work.mediaType === "program"
+              ? lang === "ar"
+                ? "برنامج"
+                : "Program"
+              : lang === "ar"
+                ? "مسلسل"
+                : "Series";
 
   const isSvgPoster = work.poster.endsWith(".svg");
 

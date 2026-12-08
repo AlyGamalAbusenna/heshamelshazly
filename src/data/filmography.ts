@@ -12,6 +12,8 @@ export interface WorkItem {
   studio?: "Pixar" | "Disney";
   metaAr: string;
   metaEn: string;
+  genreAr: string;
+  genreEn: string;
   roleAr: string;
   roleEn: string;
   poster: string;
@@ -35,7 +37,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Duke Caboom",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_c55f84bdf3de370979a0860666eb565a9737a46569ab84a223a5d4b6b464ffec.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2097388/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2097388/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2097388/",
+    "genreAr": "فانتازيا · عائلي · دراما · كوميدي · مغامرات · رسوم متحركة",
+    "genreEn": "Fantasy · Family · Drama · Comedy · Adventure · Animation"
   },
   {
     "id": "2092570",
@@ -45,13 +49,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2026,
     "mediaType": "movie",
     "isAnimated": true,
-    "metaAr": "2026 - فيلم",
-    "metaEn": "2026 - Movie",
+    "metaAr": "2026 - فيلم - رسوم متحركة",
+    "metaEn": "2026 - Movie - Cartoon",
     "roleAr": "فارس رماح",
     "roleEn": "Fares Ramah",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_2ff0ed5193ee33fe2b2e3527fd66bb46be0b39dbd1b354d3b4b05723168ca543.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2092570/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2092570/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2092570/",
+    "genreAr": "مغامرات · رسوم متحركة · كوميدي · عائلي · رياضي",
+    "genreEn": "Adventure · Animation · Comedy · Family · Sport"
   },
   {
     "id": "2090850",
@@ -68,7 +74,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Chief Bogo",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_c67a8ff72899dc5306e83df606cac659224c79a122fe25e5aa5a73c3dd3584f6.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2090850/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2090850/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2090850/",
+    "genreAr": "غموض · عائلي · جريمة · كوميدي · رسوم متحركة · مغامرات · أكشن",
+    "genreEn": "Mystery · Family · Crime · Comedy · Animation · Adventure · Action"
   },
   {
     "id": "2079991",
@@ -85,7 +93,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Lord Grigon",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_b97eefe473a18486e2d6eb6d5c49dddfe1ac60ee49acb37309bc55ed51458a11.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2079991/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2079991/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2079991/",
+    "genreAr": "رسوم متحركة · مغامرات · كوميدي · دراما · عائلي · خيال علمي · فانتازيا",
+    "genreEn": "Animation · Adventure · Comedy · Drama · Family · Science Fiction · Fantasy"
   },
   {
     "id": "2090768",
@@ -96,13 +106,15 @@ export const ALL_WORKS: WorkItem[] = [
     "mediaType": "movie",
     "isAnimated": true,
     "studio": "Disney",
-    "metaAr": "2025 - فيلم - رسوم متحركة",
-    "metaEn": "2025 - Movie - Cartoon",
+    "metaAr": "2025 - فيلم",
+    "metaEn": "2025 - Movie",
     "roleAr": "كوبرا بابل",
     "roleEn": "Cobra Bubbles",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_46a55971df4d7b7dbe260904a4ade026cd6bc63cd4156d3c5f74aa44a232fb37.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2090768/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2090768/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2090768/",
+    "genreAr": "أكشن · مغامرات · كوميدي · دراما · عائلي · خيال علمي · فانتازيا",
+    "genreEn": "Action · Adventure · Comedy · Drama · Family · Science Fiction · Fantasy"
   },
   {
     "id": "2083852",
@@ -112,13 +124,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2024,
     "mediaType": "movie",
     "isAnimated": true,
-    "metaAr": "2024 - فيلم",
-    "metaEn": "2024 - Movie",
+    "metaAr": "2024 - فيلم - رسوم متحركة",
+    "metaEn": "2024 - Movie - Cartoon",
     "roleAr": "ألفا تريون",
     "roleEn": "Alpha Trion",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_7a22cd376157b4a4664431f244020c26f70894d2f3f5d0173bdb5777a74e55c2.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2083852/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2083852/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2083852/",
+    "genreAr": "مغامرات · أكشن · رسوم متحركة · عائلي · خيال علمي · فانتازيا",
+    "genreEn": "Adventure · Action · Animation · Family · Science Fiction · Fantasy"
   },
   {
     "id": "2079262",
@@ -134,7 +148,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Vic",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_28fa6d6996d04fc3fbe9fd2b24d5db868caf335194e4d6672517711882a51137.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2079262/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2079262/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2079262/",
+    "genreAr": "رسوم متحركة · مغامرات · كوميدي · عائلي · فانتازيا",
+    "genreEn": "Animation · Adventure · Comedy · Family · Fantasy"
   },
   {
     "id": "2084435",
@@ -150,7 +166,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Vic Diamond",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_5fdb8f8fc9197ff480a3865b80759bb86c5bb10f58960a5061813e9f294ae016.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2084435/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2084435/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2084435/",
+    "genreAr": "كوميدي · مغامرات · رسوم متحركة · عائلي · موسيقي / استعراضي · فانتازيا",
+    "genreEn": "Comedy · Adventure · Animation · Family · Musical · Fantasy"
   },
   {
     "id": "2084430",
@@ -166,7 +184,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Buzz",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_0f3e7b80e326e9ab77bfc5c57b3f24e2113526f89ca2c3b07ea96dde2370d440.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2084430/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2084430/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2084430/",
+    "genreAr": "عائلي · كوميدي · مغامرات",
+    "genreEn": "Family · Comedy · Adventure"
   },
   {
     "id": "2082963",
@@ -182,7 +202,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Steve",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_1664e26969b22295b98042ff7680758e8d8d5bebc200fb29998e107cd6156b2e.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2082963/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2082963/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2082963/",
+    "genreAr": "كوميدي · عائلي · فانتازيا",
+    "genreEn": "Comedy · Family · Fantasy"
   },
   {
     "id": "2097912",
@@ -198,7 +220,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Tom",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_178bf3c92dec464b14f417135dfe700e8eb9a828c785d778959c21e18aae9deb.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2097912/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2097912/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2097912/",
+    "genreAr": "رسوم متحركة · أكشن · مغامرات · كوميدي · عائلي · فانتازيا · موسيقي / استعراضي · رومانسي",
+    "genreEn": "Animation · Action · Adventure · Comedy · Family · Fantasy · Musical · Romance"
   },
   {
     "id": "2077080",
@@ -208,13 +232,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2022,
     "mediaType": "movie",
     "isAnimated": true,
-    "metaAr": "2022 - فيلم",
-    "metaEn": "2022 - Movie",
+    "metaAr": "2022 - فيلم - رسوم متحركة",
+    "metaEn": "2022 - Movie - Cartoon",
     "roleAr": "الثعلب",
     "roleEn": "The Fox",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_9d2d75403a56bde1e3d287358abd61e20f3f0b906cb297d02f90b29df188cb73.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2077080/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2077080/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2077080/",
+    "genreAr": "رسوم متحركة · عائلي · قصير",
+    "genreEn": "Animation · Family · Short"
   },
   {
     "id": "2080602",
@@ -224,13 +250,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2022,
     "mediaType": "movie",
     "isAnimated": true,
-    "metaAr": "2022 - فيلم",
-    "metaEn": "2022 - Movie",
+    "metaAr": "2022 - فيلم - رسوم متحركة",
+    "metaEn": "2022 - Movie - Cartoon",
     "roleAr": "كرانغ ون",
     "roleEn": "Krang One",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_24104fc6b8e4046ab486127db107311cc427e712274c7056d729b10eab0b51b0.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2080602/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2080602/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2080602/",
+    "genreAr": "رسوم متحركة · أكشن · مغامرات",
+    "genreEn": "Animation · Action · Adventure"
   },
   {
     "id": "2073186",
@@ -247,7 +275,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Bob / Pumbaa / Mantis",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_119fa2456640694bd10ac26527d978f2d5979bade00f216744a12f0f16441867.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2073186/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2073186/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2073186/",
+    "genreAr": "رسوم متحركة · مغامرات · جريمة · كوميدي · غموض · عائلي",
+    "genreEn": "Animation · Adventure · Crime · Comedy · Mystery · Family"
   },
   {
     "id": "2069880",
@@ -257,13 +287,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2022,
     "mediaType": "movie",
     "isAnimated": true,
-    "metaAr": "2022 - فيلم",
-    "metaEn": "2022 - Movie",
+    "metaAr": "2022 - فيلم - رسوم متحركة",
+    "metaEn": "2022 - Movie - Cartoon",
     "roleAr": "كريبتو",
     "roleEn": "Krypto",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_29668c3f353927598b0f52558bcb3ea674c3b61e2e859bd8607ad1bbc3dfdb83.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2069880/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2069880/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2069880/",
+    "genreAr": "رسوم متحركة · أكشن · كوميدي · عائلي · فانتازيا · خيال علمي · مغامرات · جريمة",
+    "genreEn": "Animation · Action · Comedy · Family · Fantasy · Science Fiction · Adventure · Crime"
   },
   {
     "id": "2047966",
@@ -279,7 +311,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "LeBron James",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_fe83c77d1d195a5276688a990f702722ae6672590228f7f6d37b8eef8391b4ca.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2047966/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2047966/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2047966/",
+    "genreAr": "كوميدي · مغامرات · رسوم متحركة · عائلي",
+    "genreEn": "Comedy · Adventure · Animation · Family"
   },
   {
     "id": "2068409",
@@ -296,7 +330,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Massimo Marcovaldo",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_21330094c929078c7af913dda5673a2382885d43257651a2d73bc95a2a0d8fbc.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2068409/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2068409/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2068409/",
+    "genreAr": "رسوم متحركة · مغامرات · كوميدي · فانتازيا · عائلي",
+    "genreEn": "Animation · Adventure · Comedy · Fantasy · Family"
   },
   {
     "id": "2057040",
@@ -313,7 +349,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Colt Bronco",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_b71e8138c409bd22d8bbd39a9d766436f6e249cb0a632682cbf796bac9badeef.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2057040/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2057040/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2057040/",
+    "genreAr": "فانتازيا · عائلي · دراما · كوميدي · مغامرات · رسوم متحركة",
+    "genreEn": "Fantasy · Family · Drama · Comedy · Adventure · Animation"
   },
   {
     "id": "2049130",
@@ -329,7 +367,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Killian",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_695ee4d91320371d8fbf6edb5632914ee907eb2c851f56d0011711ddaa895e27.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2049130/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2049130/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2049130/",
+    "genreAr": "عائلي · كوميدي · أكشن · رسوم متحركة · خيال علمي · مغامرات · دراما",
+    "genreEn": "Family · Comedy · Action · Animation · Science Fiction · Adventure · Drama"
   },
   {
     "id": "2047628",
@@ -346,7 +386,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "King Runeard",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_51df0c109d2a08ff9e8520a514edabf3aff383ea52b824fefd57bd4e6b9c0c2e.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2047628/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2047628/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2047628/",
+    "genreAr": "موسيقي / استعراضي · فانتازيا · عائلي · كوميدي · مغامرات · رسوم متحركة · دراما",
+    "genreEn": "Musical · Fantasy · Family · Comedy · Adventure · Animation · Drama"
   },
   {
     "id": "2051582",
@@ -363,7 +405,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Duke Caboom",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_15bb860a1fddeb88c2aeb7a33930fd4e03ff961f974d0ad5a2179477fe8d4aae.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2051582/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2051582/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2051582/",
+    "genreAr": "كوميدي · مغامرات · رسوم متحركة · فانتازيا · عائلي",
+    "genreEn": "Comedy · Adventure · Animation · Fantasy · Family"
   },
   {
     "id": "2049931",
@@ -379,7 +423,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Aaron Davis (Prowler)",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_b0b4cce120a7158d66a508639a5695c53888f2b84c42bf66043b50c20de428da.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2049931/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2049931/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2049931/",
+    "genreAr": "كوميدي · رسوم متحركة · أكشن · مغامرات · عائلي · خيال علمي",
+    "genreEn": "Comedy · Animation · Action · Adventure · Family · Science Fiction"
   },
   {
     "id": "2042193",
@@ -396,7 +442,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Sheriff",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_a1842e9e1c9ea70c64ee74872883286eeb3766425a15446b8454bfd8a739e195.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2042193/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2042193/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2042193/",
+    "genreAr": "رياضي · عائلي · كوميدي · مغامرات · رسوم متحركة",
+    "genreEn": "Sport · Family · Comedy · Adventure · Animation"
   },
   {
     "id": "2037409",
@@ -406,13 +454,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2016,
     "mediaType": "movie",
     "isAnimated": true,
-    "metaAr": "2016 - فيلم",
-    "metaEn": "2016 - Movie",
+    "metaAr": "2016 - فيلم - رسوم متحركة",
+    "metaEn": "2016 - Movie - Cartoon",
     "roleAr": "نيل ديبوك ويزل",
     "roleEn": "Neil deBuck Weasel",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_130ffaf8a3a452a371df5ce21cdeb742a513d87101d709a89a34e6d8baecf95f.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2037409/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2037409/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2037409/",
+    "genreAr": "كوميدي · رسوم متحركة · مغامرات · عائلي · أكشن",
+    "genreEn": "Comedy · Animation · Adventure · Family · Action"
   },
   {
     "id": "2034536",
@@ -429,7 +479,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Chief Bogo",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_13f10afd86d06bedee71bef4f5f14268e6be3f3a5bea48f1bd7564dcfda12433.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2034536/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2034536/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2034536/",
+    "genreAr": "مغامرات · أكشن · رسوم متحركة",
+    "genreEn": "Adventure · Action · Animation"
   },
   {
     "id": "2037402",
@@ -445,7 +497,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Kai",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_fd4281e4bc89e61ede5e05bf754cc2bca95efb0f48a243fc91f649670fc710b8.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2037402/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2037402/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2037402/",
+    "genreAr": "مغامرات · رسوم متحركة · أكشن · كوميدي · عائلي",
+    "genreEn": "Adventure · Animation · Action · Comedy · Family"
   },
   {
     "id": "2044158",
@@ -461,7 +515,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Gabriel Agreste / Hawk Moth / Tom",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_c7bcdcc31381eea5e4bc8f84f606a5b2541649af759c000b1cdfd92b5ee98195.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2044158/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2044158/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2044158/",
+    "genreAr": "عائلي · تشويق وإثارة · رسوم متحركة",
+    "genreEn": "Family · Thriller · Animation"
   },
   {
     "id": "2019428",
@@ -477,7 +533,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Whiplash",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6e975bdeccbc7c029f5e18a41cbc9e53fe7fbbf17866fe449ae361043d8e8e78.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2019428/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2019428/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2019428/",
+    "genreAr": "رسوم متحركة · عائلي",
+    "genreEn": "Animation · Family"
   },
   {
     "id": "2004624",
@@ -494,7 +552,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Sheriff",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_8a3450a37422d6ab7df344d101842fe316dc402519e8351173840951e6edc008.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2004624/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2004624/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2004624/",
+    "genreAr": "كوميدي · مغامرات · رسوم متحركة",
+    "genreEn": "Comedy · Adventure · Animation"
   },
   {
     "id": "2033601",
@@ -510,7 +570,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Chichiyaku",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_aed0a6725f34e31ee3ed818009c1a1d1dea5630141af959d97ce7946d32b6527.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2033601/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2033601/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2033601/",
+    "genreAr": "رسوم متحركة · عائلي · مغامرات · فانتازيا · غموض",
+    "genreEn": "Animation · Family · Adventure · Fantasy · Mystery"
   },
   {
     "id": "2004438",
@@ -527,7 +589,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Francis",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_619afeb1d893ee5aebd5bd144d03418a6ab8b718464fe667bb4b211ba3576fc4.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2004438/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2004438/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2004438/",
+    "genreAr": "عائلي · كوميدي · رسوم متحركة",
+    "genreEn": "Family · Comedy · Animation"
   },
   {
     "id": "2002074",
@@ -544,7 +608,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Shan Yu",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_725126184dd46335f62f8dd62ab1409a8b074ccbc11a43f6c8a3e465a4473ec1.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2002074/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2002074/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2002074/",
+    "genreAr": "عائلي · موسيقي / استعراضي · مغامرات · رسوم متحركة",
+    "genreEn": "Family · Musical · Adventure · Animation"
   },
   {
     "id": "2003277",
@@ -561,7 +627,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Sykes",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_5b479c137d0e6a0824cbfd4d866742f322e4ca214584e1a7dd0d87c59c1fe7d0.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2003277/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2003277/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2003277/",
+    "genreAr": "رسوم متحركة · مغامرات · كوميدي",
+    "genreEn": "Animation · Adventure · Comedy"
   },
   {
     "id": "2097334",
@@ -577,7 +645,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6f68157140705e8557d9cf52adf3b8de8fa8c77c28192001721c7419689492e7.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2097334/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2097334/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2097334/",
+    "genreAr": "تشويق وإثارة",
+    "genreEn": "Thriller"
   },
   {
     "id": "2098919",
@@ -593,7 +663,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_10ba0cf29f98a698caae73ceedc058fd01b736d6b9eb4ae696fa0c41e8e13198.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2098919/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2098919/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2098919/",
+    "genreAr": "رسوم متحركة · عائلي · تشويق وإثارة · دراما",
+    "genreEn": "Animation · Family · Thriller · Drama"
   },
   {
     "id": "2098032",
@@ -609,7 +681,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Amgad Director",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_7791d91cd419155bcf68d4f23adce12f4bd7fafbf6b1e51289ea003ae46e5a35.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2098032/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2098032/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2098032/",
+    "genreAr": "كوميدي",
+    "genreEn": "Comedy"
   },
   {
     "id": "2094268",
@@ -625,7 +699,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Shaher",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_fef02d8416ef5afc263eb6d926205cde2921193cdb9c47a11c484c7ab8cd0fac.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2094268/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2094268/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2094268/",
+    "genreAr": "رومانسي · كوميدي · دراما",
+    "genreEn": "Romance · Comedy · Drama"
   },
   {
     "id": "2096640",
@@ -641,7 +717,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Shady's Father",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_b57d43c91f74cc132e85cd44251d12a4470a5b21690382329a9e7d458203c15b.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2096640/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2096640/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2096640/",
+    "genreAr": "تشويق وإثارة · دراما · كوميدي · عائلي",
+    "genreEn": "Thriller · Drama · Comedy · Family"
   },
   {
     "id": "2090210",
@@ -657,7 +735,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Mahmoud",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_e1d6a5e8379debfc37b2c0048c57099aea1439938b0b5ab808807043fdbe1014.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2090210/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2090210/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2090210/",
+    "genreAr": "أكشن · كوميدي",
+    "genreEn": "Action · Comedy"
   },
   {
     "id": "2090983",
@@ -673,7 +753,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Metwally",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_38bbd4d23f50fcdcf164ca9ad8c2976aecc32b9591a6757b2ac696830160407f.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2090983/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2090983/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2090983/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2084070",
@@ -689,7 +771,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Moataz",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_8108b840b9aa75b64e14b30c86f92321b4489d3fb82e508ef536ec5650734e01.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2084070/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2084070/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2084070/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2083386",
@@ -705,7 +789,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Dr. Walid Abdelwahab",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_0b3ae6ae11adab938851933983754ea51dcd28ed7c012670628c4d39f87ada6c.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2083386/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2083386/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2083386/",
+    "genreAr": "فانتازيا · كوميدي",
+    "genreEn": "Fantasy · Comedy"
   },
   {
     "id": "2074920",
@@ -721,7 +807,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_2f7e817aab94bc1ba0e5baaad4650e8fe5b1938064b8a7c9221d72007d74ca5b.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2074920/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2074920/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2074920/",
+    "genreAr": "دراما · تشويق وإثارة",
+    "genreEn": "Drama · Thriller"
   },
   {
     "id": "2084470",
@@ -737,7 +825,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_915844da937d4d7c39eea4aeec42416035b5ee8a1595beaa3e92c310561ec436.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2084470/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2084470/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2084470/",
+    "genreAr": "عائلي · مغامرات · رسوم متحركة",
+    "genreEn": "Family · Adventure · Animation"
   },
   {
     "id": "2078926",
@@ -753,7 +843,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Mansour",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6e0e322b1a646995ae99c9cee3de14a655a3d0980af92478a27f8ae2fee603b8.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2078926/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2078926/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2078926/",
+    "genreAr": "كوميدي",
+    "genreEn": "Comedy"
   },
   {
     "id": "2079414",
@@ -769,7 +861,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "The Producer",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_cb42dcd57deb19cf67e4830a2b399dfd4fca620a992591a2c41a1ce7af712367.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2079414/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2079414/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2079414/",
+    "genreAr": "دراما · موسيقي",
+    "genreEn": "Drama · Musical"
   },
   {
     "id": "2075436",
@@ -785,7 +879,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Mourad",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_9eb0ab48cc0d6db09ac3ace237fd2e4c6e2e1e4edc981f2c54830c61ad9857f9.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2075436/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2075436/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2075436/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2077420",
@@ -801,7 +897,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Khaled",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_f0cf006e533833f08460bd414980fd1ddcd78910ba728baad13970ae8c2c1df7.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2077420/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2077420/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2077420/",
+    "genreAr": "عائلي · دراما",
+    "genreEn": "Family · Drama"
   },
   {
     "id": "2074181",
@@ -817,7 +915,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Gamal El-Sharnouby",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_98b0577fce9368bd1f6657c84dc47ed26da3c1138c98ba83c19194044375175f.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2074181/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2074181/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2074181/",
+    "genreAr": "تشويق وإثارة · دراما",
+    "genreEn": "Thriller · Drama"
   },
   {
     "id": "2071271",
@@ -833,7 +933,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Ramzy",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_07513fc28d13f1d84f38961b2470768d9f1ac9b802efc4bf5db653bfdeeb716f.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2071271/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2071271/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2071271/",
+    "genreAr": "رعب · تشويق وإثارة",
+    "genreEn": "Horror · Thriller"
   },
   {
     "id": "2075916",
@@ -849,7 +951,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6210106b5db297537f68611152fa906d93071940c1af7624dc61a0c9c158c78b.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2075916/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2075916/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2075916/",
+    "genreAr": "رعب",
+    "genreEn": "Horror"
   },
   {
     "id": "2075761",
@@ -865,7 +969,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Haitham",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_5ad1d08c24594101f438bf0523d2b138d60da62d48afa72a87fcdc6dc93fe1ac.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2075761/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2075761/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2075761/",
+    "genreAr": "كوميدي",
+    "genreEn": "Comedy"
   },
   {
     "id": "2074438",
@@ -881,7 +987,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "The Producer",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_57d70f10b4d216a52e1827a30beec1315ecd9daf51a341d52771a04cd6400a08.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2074438/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2074438/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2074438/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2072854",
@@ -897,7 +1005,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_df7e5e1870ebf1fe292de53a13b19ec8f637ef816b9c36fefce56474d084c2f0.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2072854/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2072854/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2072854/",
+    "genreAr": "دراما · كوميدي",
+    "genreEn": "Drama · Comedy"
   },
   {
     "id": "2072081",
@@ -913,7 +1023,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Marwan",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_4c1218f7b2e6d40cb934d22c581f96aa31c8585f9eddda87ecce2491788c1507.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2072081/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2072081/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2072081/",
+    "genreAr": "دراما · اجتماعي",
+    "genreEn": "Drama · Social"
   },
   {
     "id": "2070655",
@@ -929,7 +1041,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Adham",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_563640dbcf77bd344e976859ac56c4ed0077237ab1d1edad88ffe04eafd9c852.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2070655/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2070655/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2070655/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2067758",
@@ -945,7 +1059,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Dr. Ehab",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6c28ffa5f749e1a7dd3096cc394d6c6657fdebb37dd2e2fafc73841535c0947f.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2067758/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2067758/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2067758/",
+    "genreAr": "رومانسي",
+    "genreEn": "Romance"
   },
   {
     "id": "2067021",
@@ -961,7 +1077,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Ezzat",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_cff755ca5251faee8c071459ad5eed0e0196a371cf1f90b9c76b8495e3fc644b.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2067021/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2067021/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2067021/",
+    "genreAr": "خيال علمي · تشويق وإثارة · رعب",
+    "genreEn": "Science Fiction · Thriller · Horror"
   },
   {
     "id": "2066778",
@@ -977,7 +1095,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Sherif",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_47618ba2fd8aba5a1af10ad9c8edbfc60454fbb296e2a985bd151a69c3a6f555.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2066778/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2066778/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2066778/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2068486",
@@ -993,7 +1113,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Guest Role",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_19192619fe07c577b3e8f5ae8072a8f507f824fc30bea3bbe3beb67df76b5f40.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2068486/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2068486/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2068486/",
+    "genreAr": "دراما · اجتماعي",
+    "genreEn": "Drama · Social"
   },
   {
     "id": "2066923",
@@ -1009,7 +1131,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Awad",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_60d0746c6169455b1f5e482242f265b93bff3c82b5c32622a08ed0625480061b.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2066923/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2066923/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2066923/",
+    "genreAr": "كوميدي · دراما · رومانسي",
+    "genreEn": "Comedy · Drama · Romance"
   },
   {
     "id": "2064096",
@@ -1019,13 +1143,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2020,
     "mediaType": "cartoon",
     "isAnimated": true,
-    "metaAr": "2020 - مسلسل",
-    "metaEn": "2020 - Series",
+    "metaAr": "2020 - مسلسل - رسوم متحركة",
+    "metaEn": "2020 - Series - Cartoon",
     "roleAr": "إبليس",
     "roleEn": "Iblis",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_04e6fc02bf82c1a6cb4f31385e896d7ddd4d708d374d39b880000b2ec20280cc.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2064096/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2064096/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2064096/",
+    "genreAr": "رسوم متحركة",
+    "genreEn": "Animation"
   },
   {
     "id": "2042455",
@@ -1041,7 +1167,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Gamal the Mechanic",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_e8a011db9d6f5f2b359f5ccae1af95e74d3a649311efc26a7f11853805e57816.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2042455/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2042455/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2042455/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2053987",
@@ -1057,7 +1185,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Joe - Dealer",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6bf02a7d525fa3dcee92c5f4e092a42432d78501bdcfa84e79419ef5fbbffd38.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2053987/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2053987/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2053987/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2056292",
@@ -1073,7 +1203,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Awad",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_aebc54128d7542d5d16442977848ce4875f285437612af80640ea720c597fdb4.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2056292/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2056292/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2056292/",
+    "genreAr": "كوميدي",
+    "genreEn": "Comedy"
   },
   {
     "id": "2054771",
@@ -1089,7 +1221,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_9a26e49e3c78430b7bfcfd4b8e825a026e6b85931aed768a3c4bb3c32031a426.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2054771/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2054771/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2054771/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2050466",
@@ -1105,7 +1239,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_21a88b2e6f0928265bc37d56f8cc790f8a52784f3a7e8d8233412fe1c112d0f4.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2050466/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2050466/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2050466/",
+    "genreAr": "دراما",
+    "genreEn": "Drama"
   },
   {
     "id": "2056050",
@@ -1121,7 +1257,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Raouf",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_1d67f035e7b07118fd5fa477fb7b1e1c45ae39f2c71e2c860d7a852b0ac32f55.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2056050/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2056050/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2056050/",
+    "genreAr": "تشويق وإثارة · جريمة",
+    "genreEn": "Thriller · Crime"
   },
   {
     "id": "2048098",
@@ -1137,7 +1275,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_f891fccd850adee69500463c9dd41df029c660b5ca61bf6f4e34dd8813852450.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2048098/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2048098/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2048098/",
+    "genreAr": "كوميدي · دراما",
+    "genreEn": "Comedy · Drama"
   },
   {
     "id": "2022171",
@@ -1153,7 +1293,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_88a789aeff4ccf3a4408e9f5369f0dd34028c8f313da2a052898ecb273cbc26d.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2022171/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2022171/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2022171/",
+    "genreAr": "تشويق وإثارة · جريمة",
+    "genreEn": "Thriller · Crime"
   },
   {
     "id": "2007132",
@@ -1169,7 +1311,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Osman",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_b84fdc91cfab52e9b790ddeec25862f565a73b6ab46d2d820f609c78192b3e25.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2007132/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2007132/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2007132/",
+    "genreAr": "تشويق وإثارة · دراما",
+    "genreEn": "Thriller · Drama"
   },
   {
     "id": "1010439",
@@ -1185,7 +1329,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Karim",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_21545357a8304acf6193c26532c7e6e587ebe326465a3e88339f3273fd4c59bb.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/1010439/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/1010439/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/1010439/",
+    "genreAr": "تشويق وإثارة · أكشن · دراما",
+    "genreEn": "Thriller · Action · Drama"
   },
   {
     "id": "2046985",
@@ -1201,7 +1347,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6ef0eda804c80b7c279db525856592c567258a7e63ea78efa56a66aeb3364ef5.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2046985/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2046985/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2046985/",
+    "genreAr": "كوميدي · رسوم متحركة",
+    "genreEn": "Comedy · Animation"
   },
   {
     "id": "2047797",
@@ -1217,7 +1365,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Omar",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_0881b9d2c2f9933c38e2bcfa7afa5e1c292280960a4186e5d830277c287502a1.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2047797/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2047797/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2047797/",
+    "genreAr": "دراما · اجتماعي",
+    "genreEn": "Drama · Social"
   },
   {
     "id": "2045770",
@@ -1233,7 +1383,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Shahdy Raafat",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_75b2a620599f8b974a1d90f51ea2b926fbc23c3a5815b583f73dc0e24957a91d.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2045770/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2045770/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2045770/",
+    "genreAr": "دراما · تشويق وإثارة",
+    "genreEn": "Drama · Thriller"
   },
   {
     "id": "2040734",
@@ -1249,7 +1401,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "The Client",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_0b5871181d3159f5ff12098c5173354b7dcfef662216fb3f0f7b973f671371d4.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2040734/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2040734/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2040734/",
+    "genreAr": "دراما · رومانسي · كوميدي",
+    "genreEn": "Drama · Romance · Comedy"
   },
   {
     "id": "2028295",
@@ -1265,7 +1419,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Guest",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_6b8069421b86dc292a208c7797d2fde6b3caac015ad93c22f14102d6e99b4016.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2028295/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2028295/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2028295/",
+    "genreAr": "حواري · اجتماعي",
+    "genreEn": "Talk Show · Social"
   },
   {
     "id": "2006646",
@@ -1281,7 +1437,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Writer",
     "poster": "https://media0110.elcinema.com/uploads/_315x420_72e3b491295c708d25da19a76ef4bb5872ca9b7a652666b549bfc3f7f4862d9c.jpg",
     "elcinemaUrlAr": "https://elcinema.com/work/2006646/",
-    "elcinemaUrlEn": "https://elcinema.com/en/work/2006646/"
+    "elcinemaUrlEn": "https://elcinema.com/en/work/2006646/",
+    "genreAr": "كوميدي",
+    "genreEn": "Comedy"
   },
   {
     "id": "vo-top20",
@@ -1297,7 +1455,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Narrator / Voice Over",
     "poster": "/logos/top20_poster.jpg",
     "elcinemaUrlAr": "",
-    "elcinemaUrlEn": ""
+    "elcinemaUrlEn": "",
+    "genreAr": "كوميدي · واقع",
+    "genreEn": "Comedy · Reality"
   },
   {
     "id": "vo-mbc-masr",
@@ -1313,7 +1473,9 @@ export const ALL_WORKS: WorkItem[] = [
     "roleEn": "Official Channel Voice",
     "poster": "/logos/mbc_masr.svg",
     "elcinemaUrlAr": "",
-    "elcinemaUrlEn": ""
+    "elcinemaUrlEn": "",
+    "genreAr": "-",
+    "genreEn": "-"
   },
   {
     "id": "vo-knockout",
@@ -1323,13 +1485,15 @@ export const ALL_WORKS: WorkItem[] = [
     "year": 2016,
     "mediaType": "program",
     "isAnimated": false,
-    "metaAr": "تعليق صوتي كوميدي - MBC Action",
-    "metaEn": "Comedy Voice Over - MBC Action",
+    "metaAr": "تعليق صوتي رياضي وأكشن - MBC Action",
+    "metaEn": "Sports & Action Voice Over - MBC Action",
     "roleAr": "المعلق الصوتي",
     "roleEn": "Narrator / Voice Over",
     "poster": "/logos/mbc_action.svg",
     "elcinemaUrlAr": "",
-    "elcinemaUrlEn": ""
+    "elcinemaUrlEn": "",
+    "genreAr": "رياضي · أكشن",
+    "genreEn": "Sport · Action"
   }
 ];
 
